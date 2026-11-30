@@ -1,0 +1,10 @@
+# C# / .NET build artifacts
+[Bb]in/
+[Oo]bj/
+
+# VS Code / IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.DS_Store
